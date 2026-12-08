@@ -1,0 +1,157 @@
+@use "../utils/" as *;
+
+body.has-webgl {
+  overflow: hidden;
+  height: 100vh;
+}
+
+.nav {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  margin-bottom: 0;
+  padding: 2rem 2.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.nav__top,
+.nav__bottom {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  gap: 2rem;
+}
+
+.nav__bottom {
+  align-items: flex-end;
+}
+
+.nav__name,
+.nav__meta {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+}
+
+.nav__toggle {
+  pointer-events: auto;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.25rem 0;
+}
+
+.nav__toggle:focus-visible,
+.nav a:focus-visible {
+  outline: 2px solid $black;
+  outline-offset: 4px;
+}
+
+.nav__desc {
+  position: static;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.nav__hint {
+  color: $col-boulder;
+}
+
+.nav__separator {
+  color: $col-boulder;
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.webgl-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+
+.webgl-canvas.is-dragging {
+  cursor: grabbing;
+}
+
+.stage__status {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 12;
+  padding: 0.75rem 1.25rem;
+  background: $white;
+  border: 1px solid oklch(88% 0.005 95);
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.gallery-fallback {
+  width: min(44vw, 680px);
+  margin: 0 auto;
+  padding: 18vh 0 14vh;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.gallery-fallback__item {
+  width: 100%;
+  aspect-ratio: 1456 / 816;
+  overflow: hidden;
+  background: oklch(93% 0.005 95);
+}
+
+.gallery-fallback__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+body.has-webgl .gallery-fallback {
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@include media("<=phone") {
+  .nav {
+    padding: 1.4rem 1.5rem;
+  }
+
+  .nav__hint,
+  .nav__separator {
+    display: none;
+  }
+
+  .gallery-fallback {
+    width: 84vw;
+    gap: 2rem;
+  }
+}

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="/shared/favicon.ico" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/scss/index.scss" />
+    <meta name="author" content="Ibrahim Raimi" />
+    <script>
+      document.documentElement.className = "js";
+    </script>
+    <title>LAB/12 — GSAP + WebGL Spiral Images</title>
+  </head>
+  <body class="loading">
+    <nav class="nav" aria-label="Site navigation">
+      <div class="nav__top">
+        <div class="nav__name" nav-anim>
+          Ibrahim <br />
+          Raimi
+        </div>
+
+        <button
+          type="button"
+          class="nav__toggle link link--metis"
+          data-view-toggle
+          aria-pressed="false"
+        >
+          Gallery view
+        </button>
+      </div>
+
+      <div class="nav__bottom">
+        <div class="nav__meta" nav-anim>LAB/12 &mdash; SPIRAL IMAGES</div>
+
+        <div class="nav__desc" nav-anim>
+          <a
+            href="https://github.com/thisstudiohq/webgl-spiral-images"
+            class="link link--metis"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="stage" id="webgl-stage">
+      <p class="stage__status" data-stage-status role="status" aria-live="polite" hidden></p>
+
+      <section class="gallery-fallback" aria-label="Editorial image gallery" data-gallery-fallback>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/01.webp"
+            alt="Editorial portrait with blonde curly hair and black turtleneck"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/02.webp"
+            alt="Editorial portrait in textured cream knitwear"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/03.webp"
+            alt="Fashion editorial study three"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/04.webp"
+            alt="Fashion editorial study four"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/05.webp"
+            alt="Fashion editorial study five"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/06.webp"
+            alt="Fashion editorial study six"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/07.webp"
+            alt="Fashion editorial study seven"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/08.webp"
+            alt="Fashion editorial study eight"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/09.webp"
+            alt="Fashion editorial study nine"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+        <figure class="gallery-fallback__item">
+          <img
+            src="/images/10.webp"
+            alt="Fashion editorial study ten"
+            width="1456"
+            height="816"
+            decoding="async"
+          />
+        </figure>
+      </section>
+    </main>
+
+    <script type="module" src="/src/js/index.js"></script>
+  </body>
+</html>
